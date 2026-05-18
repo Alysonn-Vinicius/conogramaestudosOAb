@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plano de Estudo OAB - 90 Dias</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <h1>Plano de Estudo OAB - 90 Dias</h1>
+      <p class="subtitle">Rotina de 2 matérias por dia: 1 de peso + 1 leve/complementar. Sábados são só revisão.</p>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="panel summary-panel">
+      <div>
+        <h2>Instruções</h2>
+        <ul>
+          <li>Estude primeiro a matéria de peso e depois a leve.</li>
+          <li>Use os checkboxes para marcar o dia como concluído.</li>
+          <li>O resultado fica salvo no navegador.</li>
+          <li>Use o filtro para encontrar matérias específicas.</li>
+        </ul>
+      </div>
+      <div class="stats">
+        <strong id="completed-count">0</strong>
+        <span>Dias concluídos</span>
+      </div>
+    </section>
+
+    <section class="panel filter-panel">
+      <div class="filter-group">
+        <label for="subject-filter">Filtrar assunto:</label>
+        <select id="subject-filter">
+          <option value="all">Todos os dias</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="phase-filter">Fase:</label>
+        <select id="phase-filter">
+          <option value="all">Todas</option>
+          <option value="fase1">Fase 1 (Dias 1-30)</option>
+          <option value="fase2">Fase 2 (Dias 31-70)</option>
+          <option value="fase3">Fase 3 (Dias 71-90)</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="schedule" class="schedule-grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Desenvolvido para organizar seu estudo diário da OAB com foco em questões FGV e provas anteriores.</p>
+    <p
+      >Siga as instruções, mantenha a disciplina e boa sorte nos seus estudos!</p>
+      <p style="color: white;">Alysonn Vinicius</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
